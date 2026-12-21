@@ -1,0 +1,279 @@
+
+/* Configuración general */
+
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #F4EBDD;
+    color: #30251F;
+    font-family: Arial, sans-serif;
+}
+
+/* BARRA DE NAVEGACIÓN */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo {
+    color: #30251F;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 5px;
+}
+
+.logo span {
+    color: #B58B62;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #30251F;
+    text-decoration: none;
+    font-size: 14px;
+}
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #B58B62;
+}
+
+/* SECCIÓN PRINCIPAL */
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("imagenes/portada.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.etiqueta {
+    color: #98704F;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.descripcion {
+    max-width: 500px;
+    margin: 0 auto 30px;
+    color: #74665B;
+    line-height: 1.7;
+}
+
+/* BOTÓN */
+
+.boton {
+    display: inline-block;
+    background-color: #30251F;
+    color: white;
+    padding: 16px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    transition: all 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #B58B62;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* SECCIONES */
+
+.contenido {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.contenido h2 {
+    font-size: 28px;
+}
+
+.contenido p {
+    color: #74665B;
+    line-height: 1.6;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #30251F;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+
+/* MENÚ DE PRODUCTOS */
+
+.menu {
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.menu h2 {
+    font-size: 32px;
+}
+
+.subtitulo {
+    color: #74665B;
+    margin-bottom: 40px;
+}
+
+.productos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.producto {
+    background-color: #E9DCC9;
+    padding: 35px 25px;
+    border-radius: 10px;
+    width: 250px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.producto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+.producto h3 {
+    font-size: 22px;
+}
+
+.producto p {
+    color: #74665B;
+    line-height: 1.5;
+}
+
+.producto span {
+    display: block;
+    color: #8B6246;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.producto img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+/* BOTÓN FLOTANTE DE WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25D366;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: transform 0.3s;
+}
+
+.whatsapp:hover {
+    transform: scale(1.08);
+}
+.hero .etiqueta {
+    color: #F4EBDD;
+}
+
+.hero .descripcion {
+    color: #F4EBDD;
+}
+/* OPINIONES */
+
+.opiniones {
+    text-align: center;
+    padding: 70px 8%;
+    background-color: #F0E5D6;
+}
+
+.opiniones h2 {
+    font-size: 32px;
+}
+
+.opiniones .producto h3 {
+    color: #B58B62;
+    letter-spacing: 3px;
+}
+footer h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    line-height: 1.8;
+}
