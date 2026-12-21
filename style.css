@@ -1,6 +1,4 @@
 
-/* Configuración general */
-
 
 /* CONFIGURACIÓN GENERAL */
 
@@ -50,8 +48,6 @@ nav a {
     color: #30251F;
     text-decoration: none;
     font-size: 14px;
-}
-nav a {
     transition: color 0.3s ease;
 }
 
@@ -67,7 +63,7 @@ nav a:hover {
 
     background:
         linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-        url("imagenes/portada.jpg");
+        url("portada.jpg");
 
     background-size: cover;
     background-position: center;
@@ -86,11 +82,15 @@ nav a:hover {
     margin: 25px 0;
 }
 
-.descripcion {
+.hero .descripcion {
     max-width: 500px;
     margin: 0 auto 30px;
-    color: #74665B;
+    color: #F4EBDD;
     line-height: 1.7;
+}
+
+.hero .etiqueta {
+    color: #F4EBDD;
 }
 
 /* BOTÓN */
@@ -102,7 +102,6 @@ nav a:hover {
     padding: 16px 25px;
     border-radius: 6px;
     text-decoration: none;
-    transition: background-color 0.3s;
     transition: all 0.3s ease;
 }
 
@@ -126,40 +125,6 @@ nav a:hover {
 .contenido p {
     color: #74665B;
     line-height: 1.6;
-}
-
-/* PIE DE PÁGINA */
-
-footer {
-    background-color: #30251F;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    font-size: 13px;
-}
-
-/* ADAPTACIÓN A CELULARES */
-
-@media (max-width: 600px) {
-
-    .navbar {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav {
-        gap: 14px;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .hero {
-        padding: 80px 20px;
-    }
-
-    .hero h1 {
-        font-size: 38px;
-    }
 }
 
 /* MENÚ DE PRODUCTOS */
@@ -194,12 +159,10 @@ footer {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
-
 .producto:hover {
     transform: translateY(-8px);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
 }
-
 
 .producto h3 {
     font-size: 22px;
@@ -217,6 +180,7 @@ footer {
     font-weight: bold;
     margin-top: 20px;
 }
+
 .producto img {
     width: 100%;
     height: 170px;
@@ -224,6 +188,41 @@ footer {
     border-radius: 8px;
     margin-bottom: 15px;
 }
+
+/* OPINIONES */
+
+.opiniones {
+    text-align: center;
+    padding: 70px 8%;
+    background-color: #F0E5D6;
+}
+
+.opiniones h2 {
+    font-size: 32px;
+}
+
+.opiniones .producto h3 {
+    color: #B58B62;
+    letter-spacing: 3px;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #30251F;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+footer h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
 /* BOTÓN FLOTANTE DE WHATSAPP */
 
 .whatsapp {
@@ -244,36 +243,27 @@ footer {
 .whatsapp:hover {
     transform: scale(1.08);
 }
-.hero .etiqueta {
-    color: #F4EBDD;
-}
 
-.hero .descripcion {
-    color: #F4EBDD;
-}
-/* OPINIONES */
+/* ADAPTACIÓN A CELULARES */
 
-.opiniones {
-    text-align: center;
-    padding: 70px 8%;
-    background-color: #F0E5D6;
-}
+@media (max-width: 600px) {
 
-.opiniones h2 {
-    font-size: 32px;
-}
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
 
-.opiniones .producto h3 {
-    color: #B58B62;
-    letter-spacing: 3px;
-}
-footer h3 {
-    font-family: Georgia, serif;
-    font-size: 28px;
-    letter-spacing: 4px;
-    margin-bottom: 10px;
-}
+    nav {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 
-footer p {
-    line-height: 1.8;
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
 }
